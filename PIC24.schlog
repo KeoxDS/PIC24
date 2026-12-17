@@ -1,0 +1,8 @@
+select figure at -586 826 20 -branches -sn=1
+select figure at -591 821 20 -branches -sn=1
+select figure at 3565 978 13 -branches -sn=1
+select figure at 3561 975 13 -branches -sn=1
+select figure at 3232 751 13 -branches -sn=1
+select figure at 3242 783 13 -branches -sn=1
+select figure at 1742 652 13 -branches -sn=1
+select figure at 1742 652 13 -branches -all -sn=1

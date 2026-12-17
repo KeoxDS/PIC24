@@ -1,0 +1,6 @@
+[Inputs]
+CLK
+=NewPC[5:0]=
+[Outputs]
+=PC[5:0]=
+[BiDir]

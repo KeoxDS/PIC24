@@ -1,0 +1,15 @@
+[Inputs]
+=OPCODE[4:0]=
+[Outputs]
+MemWr
+Mem2Reg
+RegWr
+RegDest
+RegBase
+Branch
+CE_N
+CE_OV
+CE_Z
+CE_C
+=ALUOP[2:0]=
+[BiDir]

@@ -1,0 +1,12 @@
+[Inputs]
+Branch
+N
+C
+Z
+OV
+=PC[5:0]=
+=Offset[4:0]=
+=BranchType[2:0]=
+[Outputs]
+=NewPC[5:0]=
+[BiDir]
